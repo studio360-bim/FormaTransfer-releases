@@ -1,5 +1,24 @@
 # Changelog
 
+## v1.9.4
+- Fixed: "Unhandled exception - Object reference not set" when adding an order while a name box was still focused.
+
+## v1.9.3
+- Fixed: the header can now be dragged to move the window, and the window edges resize it.
+
+## v1.9.2
+- The Windows title bar is gone: the blue header is now the title bar. Drag it to move the window, double-click to maximize, and use the buttons on its right.
+
+## v1.9.1
+- Orders: tick models, choose a folder and names, press "Add as order", then pick the next models. "Copy all orders" runs them top to bottom. Each order can make more than one copy of each model.
+- "Copy from" now remembers which folders were open, so you no longer expand them again every time (also after reopening the add-in).
+
+## v1.8.2
+- The main window now stays available: it opens again after each copy, with your selection and settings, so you can start another copy.
+
+## v1.8.1
+- Fixed: copies were shown as "Copied - links pending" when they had no links to repoint.
+
 ## v1.8.0
 - The same model can be copied more than once: to the same folder with different names, or to several folders.
 - New "Add this copy" button and "Copies in the list" in the Action panel. Each entry keeps its own destination and naming.
