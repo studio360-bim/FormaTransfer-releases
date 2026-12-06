@@ -1,8 +1,8 @@
-version=1.9.4
-r2022=https://raw.githubusercontent.com/ibrahimhassansm-lgtm/FormaTransfer-releases/main/v1.9.4/FormaTransfer_net48.dll|344b0b206d25f01f145ea4b094fb2a80f0ff596861a8c8ef08af22922ceb193b
-r2023=https://raw.githubusercontent.com/ibrahimhassansm-lgtm/FormaTransfer-releases/main/v1.9.4/FormaTransfer_net48.dll|344b0b206d25f01f145ea4b094fb2a80f0ff596861a8c8ef08af22922ceb193b
-r2024=https://raw.githubusercontent.com/ibrahimhassansm-lgtm/FormaTransfer-releases/main/v1.9.4/FormaTransfer_net48.dll|344b0b206d25f01f145ea4b094fb2a80f0ff596861a8c8ef08af22922ceb193b
-r2025=https://raw.githubusercontent.com/ibrahimhassansm-lgtm/FormaTransfer-releases/main/v1.9.4/FormaTransfer_net8.dll|96f950f2a23fad813ebc95c1d135059d8dedfc2b17cece90befb4f55ddbe1b23
-r2026=https://raw.githubusercontent.com/ibrahimhassansm-lgtm/FormaTransfer-releases/main/v1.9.4/FormaTransfer_net8.dll|96f950f2a23fad813ebc95c1d135059d8dedfc2b17cece90befb4f55ddbe1b23
-r2027=https://raw.githubusercontent.com/ibrahimhassansm-lgtm/FormaTransfer-releases/main/v1.9.4/FormaTransfer_net8.dll|96f950f2a23fad813ebc95c1d135059d8dedfc2b17cece90befb4f55ddbe1b23
-note=Fixed: "Unhandled exception - Object reference not set" when adding an order while a name box was still focused.
+version=1.9.5
+r2022=https://raw.githubusercontent.com/ibrahimhassansm-lgtm/FormaTransfer-releases/main/v1.9.5/FormaTransfer_net48.dll|f1a0686bb3b937db920e3f60627bed569e4a11b6dc15986671aa89ee06f28356
+r2023=https://raw.githubusercontent.com/ibrahimhassansm-lgtm/FormaTransfer-releases/main/v1.9.5/FormaTransfer_net48.dll|f1a0686bb3b937db920e3f60627bed569e4a11b6dc15986671aa89ee06f28356
+r2024=https://raw.githubusercontent.com/ibrahimhassansm-lgtm/FormaTransfer-releases/main/v1.9.5/FormaTransfer_net48.dll|f1a0686bb3b937db920e3f60627bed569e4a11b6dc15986671aa89ee06f28356
+r2025=https://raw.githubusercontent.com/ibrahimhassansm-lgtm/FormaTransfer-releases/main/v1.9.5/FormaTransfer_net8.dll|6cb1fde8f6d909baaf7dd1b270d5bf75766aebb5efab34efc69cfbc62acc99ab
+r2026=https://raw.githubusercontent.com/ibrahimhassansm-lgtm/FormaTransfer-releases/main/v1.9.5/FormaTransfer_net8.dll|6cb1fde8f6d909baaf7dd1b270d5bf75766aebb5efab34efc69cfbc62acc99ab
+r2027=https://raw.githubusercontent.com/ibrahimhassansm-lgtm/FormaTransfer-releases/main/v1.9.5/FormaTransfer_net8.dll|6cb1fde8f6d909baaf7dd1b270d5bf75766aebb5efab34efc69cfbc62acc99ab
+note=Fixed: "Object reference not set to an instance of an object" when the window came back after a copy finished.

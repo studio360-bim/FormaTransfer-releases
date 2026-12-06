@@ -1,5 +1,8 @@
 # Changelog
 
+## v1.9.5
+- Fixed: "Object reference not set to an instance of an object" when the window came back after a copy finished.
+
 ## v1.9.4
 - Fixed: "Unhandled exception - Object reference not set" when adding an order while a name box was still focused.
 
