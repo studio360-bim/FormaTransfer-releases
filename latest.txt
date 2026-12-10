@@ -1,8 +1,8 @@
-version=1.9.6
-r2022=https://raw.githubusercontent.com/ibrahimhassansm-lgtm/FormaTransfer-releases/main/v1.9.6/FormaTransfer_net48.dll|9292148dbe47d21e0f7f39297666dcb9b1ed117daf3f6e2d3521f509147cf7f8
-r2023=https://raw.githubusercontent.com/ibrahimhassansm-lgtm/FormaTransfer-releases/main/v1.9.6/FormaTransfer_net48.dll|9292148dbe47d21e0f7f39297666dcb9b1ed117daf3f6e2d3521f509147cf7f8
-r2024=https://raw.githubusercontent.com/ibrahimhassansm-lgtm/FormaTransfer-releases/main/v1.9.6/FormaTransfer_net48.dll|9292148dbe47d21e0f7f39297666dcb9b1ed117daf3f6e2d3521f509147cf7f8
-r2025=https://raw.githubusercontent.com/ibrahimhassansm-lgtm/FormaTransfer-releases/main/v1.9.6/FormaTransfer_net8.dll|1e72954a215141875f6d3201be49510352790d1663d27aed47b77b27a1eee984
-r2026=https://raw.githubusercontent.com/ibrahimhassansm-lgtm/FormaTransfer-releases/main/v1.9.6/FormaTransfer_net8.dll|1e72954a215141875f6d3201be49510352790d1663d27aed47b77b27a1eee984
-r2027=https://raw.githubusercontent.com/ibrahimhassansm-lgtm/FormaTransfer-releases/main/v1.9.6/FormaTransfer_net8.dll|1e72954a215141875f6d3201be49510352790d1663d27aed47b77b27a1eee984
-note=Links to models that are not copied now keep the location they had in the source model, instead of a temp folder.
+version=1.9.8
+r2022=https://raw.githubusercontent.com/ibrahimhassansm-lgtm/FormaTransfer-releases/main/v1.9.8/FormaTransfer_net48.dll|a2bde734318c2349a0d8748d7a1913f052d3d8e22fcff37ab74c79979fc6a0eb
+r2023=https://raw.githubusercontent.com/ibrahimhassansm-lgtm/FormaTransfer-releases/main/v1.9.8/FormaTransfer_net48.dll|a2bde734318c2349a0d8748d7a1913f052d3d8e22fcff37ab74c79979fc6a0eb
+r2024=https://raw.githubusercontent.com/ibrahimhassansm-lgtm/FormaTransfer-releases/main/v1.9.8/FormaTransfer_net48.dll|a2bde734318c2349a0d8748d7a1913f052d3d8e22fcff37ab74c79979fc6a0eb
+r2025=https://raw.githubusercontent.com/ibrahimhassansm-lgtm/FormaTransfer-releases/main/v1.9.8/FormaTransfer_net8.dll|68b879b765adae07eb76e526bef3a0d4a3b4c66c0c6d2247c2f8520ec6ea9d3b
+r2026=https://raw.githubusercontent.com/ibrahimhassansm-lgtm/FormaTransfer-releases/main/v1.9.8/FormaTransfer_net8.dll|68b879b765adae07eb76e526bef3a0d4a3b4c66c0c6d2247c2f8520ec6ea9d3b
+r2027=https://raw.githubusercontent.com/ibrahimhassansm-lgtm/FormaTransfer-releases/main/v1.9.8/FormaTransfer_net8.dll|68b879b765adae07eb76e526bef3a0d4a3b4c66c0c6d2247c2f8520ec6ea9d3b
+note=Links that are not copied are matched to the source model's links by their id, not only by name, so they return to the original location.

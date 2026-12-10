@@ -1,5 +1,11 @@
 # Changelog
 
+## v1.9.8
+- Links that are not copied are matched to the source model's links by their id, not only by name, so they return to the original location.
+
+## v1.9.7
+- Links that are not copied: also tries the folder next to the source model, checks that the link really loaded, and writes each attempt to the log.
+
 ## v1.9.6
 - Links to models that are not copied now keep the location they had in the source model, instead of a temp folder.
 
