@@ -1,8 +1,8 @@
-version=1.9.5
-r2022=https://raw.githubusercontent.com/ibrahimhassansm-lgtm/FormaTransfer-releases/main/v1.9.5/FormaTransfer_net48.dll|f1a0686bb3b937db920e3f60627bed569e4a11b6dc15986671aa89ee06f28356
-r2023=https://raw.githubusercontent.com/ibrahimhassansm-lgtm/FormaTransfer-releases/main/v1.9.5/FormaTransfer_net48.dll|f1a0686bb3b937db920e3f60627bed569e4a11b6dc15986671aa89ee06f28356
-r2024=https://raw.githubusercontent.com/ibrahimhassansm-lgtm/FormaTransfer-releases/main/v1.9.5/FormaTransfer_net48.dll|f1a0686bb3b937db920e3f60627bed569e4a11b6dc15986671aa89ee06f28356
-r2025=https://raw.githubusercontent.com/ibrahimhassansm-lgtm/FormaTransfer-releases/main/v1.9.5/FormaTransfer_net8.dll|6cb1fde8f6d909baaf7dd1b270d5bf75766aebb5efab34efc69cfbc62acc99ab
-r2026=https://raw.githubusercontent.com/ibrahimhassansm-lgtm/FormaTransfer-releases/main/v1.9.5/FormaTransfer_net8.dll|6cb1fde8f6d909baaf7dd1b270d5bf75766aebb5efab34efc69cfbc62acc99ab
-r2027=https://raw.githubusercontent.com/ibrahimhassansm-lgtm/FormaTransfer-releases/main/v1.9.5/FormaTransfer_net8.dll|6cb1fde8f6d909baaf7dd1b270d5bf75766aebb5efab34efc69cfbc62acc99ab
-note=Fixed: "Object reference not set to an instance of an object" when the window came back after a copy finished.
+version=1.9.6
+r2022=https://raw.githubusercontent.com/ibrahimhassansm-lgtm/FormaTransfer-releases/main/v1.9.6/FormaTransfer_net48.dll|9292148dbe47d21e0f7f39297666dcb9b1ed117daf3f6e2d3521f509147cf7f8
+r2023=https://raw.githubusercontent.com/ibrahimhassansm-lgtm/FormaTransfer-releases/main/v1.9.6/FormaTransfer_net48.dll|9292148dbe47d21e0f7f39297666dcb9b1ed117daf3f6e2d3521f509147cf7f8
+r2024=https://raw.githubusercontent.com/ibrahimhassansm-lgtm/FormaTransfer-releases/main/v1.9.6/FormaTransfer_net48.dll|9292148dbe47d21e0f7f39297666dcb9b1ed117daf3f6e2d3521f509147cf7f8
+r2025=https://raw.githubusercontent.com/ibrahimhassansm-lgtm/FormaTransfer-releases/main/v1.9.6/FormaTransfer_net8.dll|1e72954a215141875f6d3201be49510352790d1663d27aed47b77b27a1eee984
+r2026=https://raw.githubusercontent.com/ibrahimhassansm-lgtm/FormaTransfer-releases/main/v1.9.6/FormaTransfer_net8.dll|1e72954a215141875f6d3201be49510352790d1663d27aed47b77b27a1eee984
+r2027=https://raw.githubusercontent.com/ibrahimhassansm-lgtm/FormaTransfer-releases/main/v1.9.6/FormaTransfer_net8.dll|1e72954a215141875f6d3201be49510352790d1663d27aed47b77b27a1eee984
+note=Links to models that are not copied now keep the location they had in the source model, instead of a temp folder.

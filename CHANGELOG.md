@@ -1,5 +1,8 @@
 # Changelog
 
+## v1.9.6
+- Links to models that are not copied now keep the location they had in the source model, instead of a temp folder.
+
 ## v1.9.5
 - Fixed: "Object reference not set to an instance of an object" when the window came back after a copy finished.
 
