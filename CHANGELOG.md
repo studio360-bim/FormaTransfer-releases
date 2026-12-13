@@ -1,5 +1,17 @@
 # Changelog
 
+## v1.9.12
+- New option in the Action panel: "Keep links to other models". Off = the copy is made without its Revit links (faster). On = links are kept and repointed, as before.
+
+## v1.9.11
+- Revit error messages that need a click (such as deleting dimensions that lost their references) are now resolved automatically with Revit's default fix, so the copy no longer freezes. Each one is written to the log.
+
+## v1.9.10
+- Faster: missing linked models are looked up in one pass through the project folders, not one search per link.
+
+## v1.9.9
+- Links to models that are not copied: when the source model gives no path, the model is looked up by name in the project's Desktop Connector folders (archive folders skipped) and linked from there.
+
 ## v1.9.8
 - Links that are not copied are matched to the source model's links by their id, not only by name, so they return to the original location.
 

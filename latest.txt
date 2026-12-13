@@ -1,8 +1,8 @@
-version=1.9.8
-r2022=https://raw.githubusercontent.com/ibrahimhassansm-lgtm/FormaTransfer-releases/main/v1.9.8/FormaTransfer_net48.dll|a2bde734318c2349a0d8748d7a1913f052d3d8e22fcff37ab74c79979fc6a0eb
-r2023=https://raw.githubusercontent.com/ibrahimhassansm-lgtm/FormaTransfer-releases/main/v1.9.8/FormaTransfer_net48.dll|a2bde734318c2349a0d8748d7a1913f052d3d8e22fcff37ab74c79979fc6a0eb
-r2024=https://raw.githubusercontent.com/ibrahimhassansm-lgtm/FormaTransfer-releases/main/v1.9.8/FormaTransfer_net48.dll|a2bde734318c2349a0d8748d7a1913f052d3d8e22fcff37ab74c79979fc6a0eb
-r2025=https://raw.githubusercontent.com/ibrahimhassansm-lgtm/FormaTransfer-releases/main/v1.9.8/FormaTransfer_net8.dll|68b879b765adae07eb76e526bef3a0d4a3b4c66c0c6d2247c2f8520ec6ea9d3b
-r2026=https://raw.githubusercontent.com/ibrahimhassansm-lgtm/FormaTransfer-releases/main/v1.9.8/FormaTransfer_net8.dll|68b879b765adae07eb76e526bef3a0d4a3b4c66c0c6d2247c2f8520ec6ea9d3b
-r2027=https://raw.githubusercontent.com/ibrahimhassansm-lgtm/FormaTransfer-releases/main/v1.9.8/FormaTransfer_net8.dll|68b879b765adae07eb76e526bef3a0d4a3b4c66c0c6d2247c2f8520ec6ea9d3b
-note=Links that are not copied are matched to the source model's links by their id, not only by name, so they return to the original location.
+version=1.9.12
+r2022=https://raw.githubusercontent.com/ibrahimhassansm-lgtm/FormaTransfer-releases/main/v1.9.12/FormaTransfer_net48.dll|e474c51518267a2231acc239b67d2fc320ee081fa53f746a46fb55b123b83ac5
+r2023=https://raw.githubusercontent.com/ibrahimhassansm-lgtm/FormaTransfer-releases/main/v1.9.12/FormaTransfer_net48.dll|e474c51518267a2231acc239b67d2fc320ee081fa53f746a46fb55b123b83ac5
+r2024=https://raw.githubusercontent.com/ibrahimhassansm-lgtm/FormaTransfer-releases/main/v1.9.12/FormaTransfer_net48.dll|e474c51518267a2231acc239b67d2fc320ee081fa53f746a46fb55b123b83ac5
+r2025=https://raw.githubusercontent.com/ibrahimhassansm-lgtm/FormaTransfer-releases/main/v1.9.12/FormaTransfer_net8.dll|1844d535a8cc9617b0d9d53ebd1a2efbe5e982660867c09aa88e9b89fc501bbf
+r2026=https://raw.githubusercontent.com/ibrahimhassansm-lgtm/FormaTransfer-releases/main/v1.9.12/FormaTransfer_net8.dll|1844d535a8cc9617b0d9d53ebd1a2efbe5e982660867c09aa88e9b89fc501bbf
+r2027=https://raw.githubusercontent.com/ibrahimhassansm-lgtm/FormaTransfer-releases/main/v1.9.12/FormaTransfer_net8.dll|1844d535a8cc9617b0d9d53ebd1a2efbe5e982660867c09aa88e9b89fc501bbf
+note=New option in the Action panel: "Keep links to other models". Off = the copy is made without its Revit links (faster). On = links are kept and repointed, as before.
