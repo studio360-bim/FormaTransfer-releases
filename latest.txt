@@ -1,8 +1,8 @@
-version=1.9.12
-r2022=https://raw.githubusercontent.com/ibrahimhassansm-lgtm/FormaTransfer-releases/main/v1.9.12/FormaTransfer_net48.dll|e474c51518267a2231acc239b67d2fc320ee081fa53f746a46fb55b123b83ac5
-r2023=https://raw.githubusercontent.com/ibrahimhassansm-lgtm/FormaTransfer-releases/main/v1.9.12/FormaTransfer_net48.dll|e474c51518267a2231acc239b67d2fc320ee081fa53f746a46fb55b123b83ac5
-r2024=https://raw.githubusercontent.com/ibrahimhassansm-lgtm/FormaTransfer-releases/main/v1.9.12/FormaTransfer_net48.dll|e474c51518267a2231acc239b67d2fc320ee081fa53f746a46fb55b123b83ac5
-r2025=https://raw.githubusercontent.com/ibrahimhassansm-lgtm/FormaTransfer-releases/main/v1.9.12/FormaTransfer_net8.dll|1844d535a8cc9617b0d9d53ebd1a2efbe5e982660867c09aa88e9b89fc501bbf
-r2026=https://raw.githubusercontent.com/ibrahimhassansm-lgtm/FormaTransfer-releases/main/v1.9.12/FormaTransfer_net8.dll|1844d535a8cc9617b0d9d53ebd1a2efbe5e982660867c09aa88e9b89fc501bbf
-r2027=https://raw.githubusercontent.com/ibrahimhassansm-lgtm/FormaTransfer-releases/main/v1.9.12/FormaTransfer_net8.dll|1844d535a8cc9617b0d9d53ebd1a2efbe5e982660867c09aa88e9b89fc501bbf
-note=New option in the Action panel: "Keep links to other models". Off = the copy is made without its Revit links (faster). On = links are kept and repointed, as before.
+version=1.9.14
+r2022=https://raw.githubusercontent.com/ibrahimhassansm-lgtm/FormaTransfer-releases/main/v1.9.14/FormaTransfer_net48.dll|8e7a3aa5de3b54d1190c677eeb4853fe16e77ff7cda752db8915508a564db205
+r2023=https://raw.githubusercontent.com/ibrahimhassansm-lgtm/FormaTransfer-releases/main/v1.9.14/FormaTransfer_net48.dll|8e7a3aa5de3b54d1190c677eeb4853fe16e77ff7cda752db8915508a564db205
+r2024=https://raw.githubusercontent.com/ibrahimhassansm-lgtm/FormaTransfer-releases/main/v1.9.14/FormaTransfer_net48.dll|8e7a3aa5de3b54d1190c677eeb4853fe16e77ff7cda752db8915508a564db205
+r2025=https://raw.githubusercontent.com/ibrahimhassansm-lgtm/FormaTransfer-releases/main/v1.9.14/FormaTransfer_net8.dll|c4cd22548d9d59b3c5edd97323ad5e6907ad24b3103495d6bf448994d4f76126
+r2026=https://raw.githubusercontent.com/ibrahimhassansm-lgtm/FormaTransfer-releases/main/v1.9.14/FormaTransfer_net8.dll|c4cd22548d9d59b3c5edd97323ad5e6907ad24b3103495d6bf448994d4f76126
+r2027=https://raw.githubusercontent.com/ibrahimhassansm-lgtm/FormaTransfer-releases/main/v1.9.14/FormaTransfer_net8.dll|c4cd22548d9d59b3c5edd97323ad5e6907ad24b3103495d6bf448994d4f76126
+note=Links are never loaded from a local Desktop Connector file any more. That made Revit create "_backup" folders next to the linked models in Docs. Only cloud links are restored.

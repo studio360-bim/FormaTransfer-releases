@@ -1,5 +1,11 @@
 # Changelog
 
+## v1.9.14
+- Links are never loaded from a local Desktop Connector file any more. That made Revit create "_backup" folders next to the linked models in Docs. Only cloud links are restored.
+
+## v1.9.13
+- Links that are not copied are now restored as cloud links (the model's own cloud id) instead of local Desktop Connector paths. If the cloud id cannot be read, the local file is used and the log says so.
+
 ## v1.9.12
 - New option in the Action panel: "Keep links to other models". Off = the copy is made without its Revit links (faster). On = links are kept and repointed, as before.
 
