@@ -1,5 +1,8 @@
 # Changelog
 
+## v1.10.0
+- New button "Without Desktop Connector": copy local .rvt files (for example downloaded from Docs) to a Docs folder you paste by its web address. It opens in its own window, so the Desktop Connector copy screen is not touched.
+
 ## v1.9.14
 - Links are never loaded from a local Desktop Connector file any more. That made Revit create "_backup" folders next to the linked models in Docs. Only cloud links are restored.
 

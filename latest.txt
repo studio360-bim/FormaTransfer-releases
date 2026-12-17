@@ -1,8 +1,8 @@
-version=1.9.14
-r2022=https://raw.githubusercontent.com/ibrahimhassansm-lgtm/FormaTransfer-releases/main/v1.9.14/FormaTransfer_net48.dll|8e7a3aa5de3b54d1190c677eeb4853fe16e77ff7cda752db8915508a564db205
-r2023=https://raw.githubusercontent.com/ibrahimhassansm-lgtm/FormaTransfer-releases/main/v1.9.14/FormaTransfer_net48.dll|8e7a3aa5de3b54d1190c677eeb4853fe16e77ff7cda752db8915508a564db205
-r2024=https://raw.githubusercontent.com/ibrahimhassansm-lgtm/FormaTransfer-releases/main/v1.9.14/FormaTransfer_net48.dll|8e7a3aa5de3b54d1190c677eeb4853fe16e77ff7cda752db8915508a564db205
-r2025=https://raw.githubusercontent.com/ibrahimhassansm-lgtm/FormaTransfer-releases/main/v1.9.14/FormaTransfer_net8.dll|c4cd22548d9d59b3c5edd97323ad5e6907ad24b3103495d6bf448994d4f76126
-r2026=https://raw.githubusercontent.com/ibrahimhassansm-lgtm/FormaTransfer-releases/main/v1.9.14/FormaTransfer_net8.dll|c4cd22548d9d59b3c5edd97323ad5e6907ad24b3103495d6bf448994d4f76126
-r2027=https://raw.githubusercontent.com/ibrahimhassansm-lgtm/FormaTransfer-releases/main/v1.9.14/FormaTransfer_net8.dll|c4cd22548d9d59b3c5edd97323ad5e6907ad24b3103495d6bf448994d4f76126
-note=Links are never loaded from a local Desktop Connector file any more. That made Revit create "_backup" folders next to the linked models in Docs. Only cloud links are restored.
+version=1.10.0
+r2022=https://raw.githubusercontent.com/ibrahimhassansm-lgtm/FormaTransfer-releases/main/v1.10.0/FormaTransfer_net48.dll|7718ee44f6201fbdcc886895f18c0c07c5796858cf9d1c3056eaad5ead4fdf56
+r2023=https://raw.githubusercontent.com/ibrahimhassansm-lgtm/FormaTransfer-releases/main/v1.10.0/FormaTransfer_net48.dll|7718ee44f6201fbdcc886895f18c0c07c5796858cf9d1c3056eaad5ead4fdf56
+r2024=https://raw.githubusercontent.com/ibrahimhassansm-lgtm/FormaTransfer-releases/main/v1.10.0/FormaTransfer_net48.dll|7718ee44f6201fbdcc886895f18c0c07c5796858cf9d1c3056eaad5ead4fdf56
+r2025=https://raw.githubusercontent.com/ibrahimhassansm-lgtm/FormaTransfer-releases/main/v1.10.0/FormaTransfer_net8.dll|2ac80732e053d70424b39410ed027b780018d9a692b215ef35dd0d9e48d9a368
+r2026=https://raw.githubusercontent.com/ibrahimhassansm-lgtm/FormaTransfer-releases/main/v1.10.0/FormaTransfer_net8.dll|2ac80732e053d70424b39410ed027b780018d9a692b215ef35dd0d9e48d9a368
+r2027=https://raw.githubusercontent.com/ibrahimhassansm-lgtm/FormaTransfer-releases/main/v1.10.0/FormaTransfer_net8.dll|2ac80732e053d70424b39410ed027b780018d9a692b215ef35dd0d9e48d9a368
+note=New button "Without Desktop Connector": copy local .rvt files (for example downloaded from Docs) to a Docs folder you paste by its web address. It opens in its own window, so the Desktop Connector copy screen is not touched.
