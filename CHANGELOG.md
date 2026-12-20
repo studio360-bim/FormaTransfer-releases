@@ -1,5 +1,14 @@
 # Changelog
 
+## v1.10.3
+- Links to models that are not in the copy are now restored from the source model's own saved link path (the "Saved Path" in Manage Links): same cloud model, no searching, no Desktop Connector files. The file-id method from 1.10.2 stays as a fallback.
+
+## v1.10.2
+- Links to models that are not in the copy are now restored as cloud links automatically: the model's cloud id is read from its Desktop Connector file (same method as Smart Linker) and the project id comes from Revit's cloud cache. No "Reload from cloud" needed.
+
+## v1.10.1
+- If opening a model fails, it is tried again automatically (up to 2 more times) instead of marking the model as failed. A first open can fail once while the file is still being prepared.
+
 ## v1.10.0
 - New button "Without Desktop Connector": copy local .rvt files (for example downloaded from Docs) to a Docs folder you paste by its web address. It opens in its own window, so the Desktop Connector copy screen is not touched.
 
