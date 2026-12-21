@@ -1,5 +1,26 @@
 # Changelog
 
+## v1.11.0
+- New switch above "Copy from": **Desktop Connector** or **Files from my PC**. In "Files from my PC" you pick any folder on your computer; the destination is still chosen from your Forma folders. Models without worksharing get worksharing enabled so the copy is a workshared cloud model.
+
+## v1.10.9
+- The log now shows what the source model stores for each link that is not copied (saved path and ids), to find why a link points to a different file than the original.
+
+## v1.10.8
+- The account box now shows clear steps for adding the Account (Hub) ID once.
+
+## v1.10.7
+- Newer Desktop Connector shows a scope id instead of the Account (Hub) id, and Forma rejected it ("account Id is invalid for the current user"). The add-in now uses your saved Account ID in that case (set once via the account box) and no longer overwrites it.
+
+## v1.10.6
+- Fixed "Not a Forma folder": newer Desktop Connector versions write the account (Hub) id as "urn:adsk.ace:prod.scope:<id>"; the add-in now reads that form too.
+
+## v1.10.5
+- When a destination folder is not recognised, the reason is written to destination.log (in the FormaTransfer folder under %APPDATA%).
+
+## v1.10.4
+- Destination folders deep in a project (long Desktop Connector identity) are now recognised; before, they could show "Not a Forma folder".
+
 ## v1.10.3
 - Links to models that are not in the copy are now restored from the source model's own saved link path (the "Saved Path" in Manage Links): same cloud model, no searching, no Desktop Connector files. The file-id method from 1.10.2 stays as a fallback.
 

@@ -1,8 +1,8 @@
-version=1.10.3
-r2022=https://raw.githubusercontent.com/ibrahimhassansm-lgtm/FormaTransfer-releases/main/v1.10.3/FormaTransfer_net48.dll|b99e53e9e8fe81b9be9ac91844b88969f44d411fbb9794ac339814368aee1504
-r2023=https://raw.githubusercontent.com/ibrahimhassansm-lgtm/FormaTransfer-releases/main/v1.10.3/FormaTransfer_net48.dll|b99e53e9e8fe81b9be9ac91844b88969f44d411fbb9794ac339814368aee1504
-r2024=https://raw.githubusercontent.com/ibrahimhassansm-lgtm/FormaTransfer-releases/main/v1.10.3/FormaTransfer_net48.dll|b99e53e9e8fe81b9be9ac91844b88969f44d411fbb9794ac339814368aee1504
-r2025=https://raw.githubusercontent.com/ibrahimhassansm-lgtm/FormaTransfer-releases/main/v1.10.3/FormaTransfer_net8.dll|fc2813364074ff9b2c8e895788448c2876cfb57ae9571d220ca520ada32bed3e
-r2026=https://raw.githubusercontent.com/ibrahimhassansm-lgtm/FormaTransfer-releases/main/v1.10.3/FormaTransfer_net8.dll|fc2813364074ff9b2c8e895788448c2876cfb57ae9571d220ca520ada32bed3e
-r2027=https://raw.githubusercontent.com/ibrahimhassansm-lgtm/FormaTransfer-releases/main/v1.10.3/FormaTransfer_net8.dll|fc2813364074ff9b2c8e895788448c2876cfb57ae9571d220ca520ada32bed3e
-note=Links to models that are not in the copy are now restored from the source model's own saved link path (the "Saved Path" in Manage Links): same cloud model, no searching, no Desktop Connector files. The file-id method from 1.10.2 stays as a fallback.
+version=1.11.0
+r2022=https://raw.githubusercontent.com/ibrahimhassansm-lgtm/FormaTransfer-releases/main/v1.11.0/FormaTransfer_net48.dll|354bbe67ce04884be362c88549cd56454c09cb6eec0d60e9904714d15ef4fd51
+r2023=https://raw.githubusercontent.com/ibrahimhassansm-lgtm/FormaTransfer-releases/main/v1.11.0/FormaTransfer_net48.dll|354bbe67ce04884be362c88549cd56454c09cb6eec0d60e9904714d15ef4fd51
+r2024=https://raw.githubusercontent.com/ibrahimhassansm-lgtm/FormaTransfer-releases/main/v1.11.0/FormaTransfer_net48.dll|354bbe67ce04884be362c88549cd56454c09cb6eec0d60e9904714d15ef4fd51
+r2025=https://raw.githubusercontent.com/ibrahimhassansm-lgtm/FormaTransfer-releases/main/v1.11.0/FormaTransfer_net8.dll|e457023c3c0d2d36215250d681142b008c45ffd20207a1c11510466aa54edb31
+r2026=https://raw.githubusercontent.com/ibrahimhassansm-lgtm/FormaTransfer-releases/main/v1.11.0/FormaTransfer_net8.dll|e457023c3c0d2d36215250d681142b008c45ffd20207a1c11510466aa54edb31
+r2027=https://raw.githubusercontent.com/ibrahimhassansm-lgtm/FormaTransfer-releases/main/v1.11.0/FormaTransfer_net8.dll|e457023c3c0d2d36215250d681142b008c45ffd20207a1c11510466aa54edb31
+note=New switch above "Copy from": **Desktop Connector** or **Files from my PC**. In "Files from my PC" you pick any folder on your computer; the destination is still chosen from your Forma folders. Models without worksharing get worksharing enabled so the copy is a workshared cloud model.
