@@ -1,5 +1,8 @@
 # Changelog
 
+## v1.11.2
+- The link records (which consumed or live file each link points to) are now read from the original source opened from the cloud, because the staged copy in Temp loses them.
+
 ## v1.11.1
 - A link to a model that is not copied now points to the same file the source linked: the consumed copy of the host's discipline, or the live model. The link's own record (item id and saved path) is read from the source and applied to the copy. The log shows "source link record" lines.
 
