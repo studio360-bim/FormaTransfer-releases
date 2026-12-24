@@ -1,8 +1,8 @@
-version=1.11.0
-r2022=https://raw.githubusercontent.com/ibrahimhassansm-lgtm/FormaTransfer-releases/main/v1.11.0/FormaTransfer_net48.dll|354bbe67ce04884be362c88549cd56454c09cb6eec0d60e9904714d15ef4fd51
-r2023=https://raw.githubusercontent.com/ibrahimhassansm-lgtm/FormaTransfer-releases/main/v1.11.0/FormaTransfer_net48.dll|354bbe67ce04884be362c88549cd56454c09cb6eec0d60e9904714d15ef4fd51
-r2024=https://raw.githubusercontent.com/ibrahimhassansm-lgtm/FormaTransfer-releases/main/v1.11.0/FormaTransfer_net48.dll|354bbe67ce04884be362c88549cd56454c09cb6eec0d60e9904714d15ef4fd51
-r2025=https://raw.githubusercontent.com/ibrahimhassansm-lgtm/FormaTransfer-releases/main/v1.11.0/FormaTransfer_net8.dll|e457023c3c0d2d36215250d681142b008c45ffd20207a1c11510466aa54edb31
-r2026=https://raw.githubusercontent.com/ibrahimhassansm-lgtm/FormaTransfer-releases/main/v1.11.0/FormaTransfer_net8.dll|e457023c3c0d2d36215250d681142b008c45ffd20207a1c11510466aa54edb31
-r2027=https://raw.githubusercontent.com/ibrahimhassansm-lgtm/FormaTransfer-releases/main/v1.11.0/FormaTransfer_net8.dll|e457023c3c0d2d36215250d681142b008c45ffd20207a1c11510466aa54edb31
-note=New switch above "Copy from": **Desktop Connector** or **Files from my PC**. In "Files from my PC" you pick any folder on your computer; the destination is still chosen from your Forma folders. Models without worksharing get worksharing enabled so the copy is a workshared cloud model.
+version=1.11.1
+r2022=https://raw.githubusercontent.com/ibrahimhassansm-lgtm/FormaTransfer-releases/main/v1.11.1/FormaTransfer_net48.dll|a17756bcadc9080a2f5e8bdaf877bde03b7b8061277bc51da28d5e60d78eef40
+r2023=https://raw.githubusercontent.com/ibrahimhassansm-lgtm/FormaTransfer-releases/main/v1.11.1/FormaTransfer_net48.dll|a17756bcadc9080a2f5e8bdaf877bde03b7b8061277bc51da28d5e60d78eef40
+r2024=https://raw.githubusercontent.com/ibrahimhassansm-lgtm/FormaTransfer-releases/main/v1.11.1/FormaTransfer_net48.dll|a17756bcadc9080a2f5e8bdaf877bde03b7b8061277bc51da28d5e60d78eef40
+r2025=https://raw.githubusercontent.com/ibrahimhassansm-lgtm/FormaTransfer-releases/main/v1.11.1/FormaTransfer_net8.dll|f7d2671233fd021c486f716dbecd6d59f20fc0b2869cd00488f0d325c1ebfb5f
+r2026=https://raw.githubusercontent.com/ibrahimhassansm-lgtm/FormaTransfer-releases/main/v1.11.1/FormaTransfer_net8.dll|f7d2671233fd021c486f716dbecd6d59f20fc0b2869cd00488f0d325c1ebfb5f
+r2027=https://raw.githubusercontent.com/ibrahimhassansm-lgtm/FormaTransfer-releases/main/v1.11.1/FormaTransfer_net8.dll|f7d2671233fd021c486f716dbecd6d59f20fc0b2869cd00488f0d325c1ebfb5f
+note=A link to a model that is not copied now points to the same file the source linked: the consumed copy of the host's discipline, or the live model. The link's own record (item id and saved path) is read from the source and applied to the copy. The log shows "source link record" lines.

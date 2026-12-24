@@ -1,5 +1,8 @@
 # Changelog
 
+## v1.11.1
+- A link to a model that is not copied now points to the same file the source linked: the consumed copy of the host's discipline, or the live model. The link's own record (item id and saved path) is read from the source and applied to the copy. The log shows "source link record" lines.
+
 ## v1.11.0
 - New switch above "Copy from": **Desktop Connector** or **Files from my PC**. In "Files from my PC" you pick any folder on your computer; the destination is still chosen from your Forma folders. Models without worksharing get worksharing enabled so the copy is a workshared cloud model.
 
